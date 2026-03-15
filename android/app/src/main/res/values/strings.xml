@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">专注锁</string>
+    <string name="accessibility_service_description">专注锁无障碍服务用于监控前台应用，在专注会话期间阻止访问非白名单应用，帮助您保持专注。该服务不会收集任何个人数据。</string>
+    <string name="accessibility_service_summary">监控前台应用以实现专注锁定功能</string>
+    <string name="channel_name">专注会话</string>
+    <string name="channel_description">显示当前专注会话的剩余时间</string>
+    <string name="notification_title">专注中...</string>
+</resources>

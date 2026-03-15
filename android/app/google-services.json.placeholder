@@ -1,0 +1,5 @@
+{
+  "_comment": "Replace this file with your actual google-services.json from Firebase Console.",
+  "_comment2": "See SETUP.md for instructions on how to create a Firebase project.",
+  "_comment3": "The app will work without Firebase - cloud sync will be disabled."
+}
